@@ -4,7 +4,7 @@
 
 ## 方案
 
-- `requirement-clarify/` — 需求梳理五步（已开工）
+- [`clarify.md`](clarify.md) — 需求梳理（已开工）
 
 ## 蓝图
 
