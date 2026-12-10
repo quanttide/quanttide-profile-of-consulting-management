@@ -2,7 +2,7 @@
 
 ## 需求
 
-产品研发要先有一份可信赖的用户故事地图：以用户视角刻画需求，让所有人看到同一张产品地图。事实源 [clarify.md](https://github.com/quanttide/quanttide-product/blob/main/docs/handbook/stage/clarify.md)。
+产品研发要先有一份可信赖的产品需求描述方法：以用户视角刻画需求，让所有人看到同一张产品地图。
 
 素材是零碎的：研发日志各流、访谈记录、需求文档、功能清单，都是原始话语，彼此不成结构。
 
