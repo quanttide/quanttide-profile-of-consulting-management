@@ -6,7 +6,7 @@
 
 按「方向 → 方案 → 步骤」三层组织，与课程档案（quanttide-profile-of-course-development）同构：
 
-- **方向**——对外交付的方法领域，现设七个：`devops-engineering/`（工程交付）、`business-development/`（商务接单）、`human-resources/`（人才培养与雇佣）、`product-development/`（需求与设计）、`vibe-working/`（AI 办公工作流）、`vibe-coding/`（AI 编程）、`game-development/`（游戏研发）、`infrastructure/`（基础设施）。每个方向一份 `index.md` 陈述方向本身，`README.md` 只列方案与蓝图。
+- **方向**——对外交付的方法领域，现设九个：`devops-engineering/`（工程交付）、`business-development/`（商务接单）、`human-resources/`（人才培养与雇佣）、`product-development/`（需求与设计）、`vibe-working/`（AI 办公工作流）、`vibe-coding/`（AI 编程）、`game-development/`（游戏研发）、`infrastructure/`（基础设施）、`meta-engineering/`（元工程：做事情的方法本身——仓族组织、内容归位、派活与验收）。每个方向一份 `index.md` 陈述方向本身，`README.md` 只列方案与蓝图。
 - **方案**——方向下可独立交付的解决方案单元，对应课程的课节位，一个方案一个文件（`<方案>.md`，与方向 README 同层）。
 - **步骤**——方案内问题分解的执行序列，编号即顺序，对应课程的步骤位。方法本体在各域 handbook（单一事实源），步骤带事实源入口，正文不复制。
 
