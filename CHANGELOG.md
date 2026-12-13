@@ -1,5 +1,13 @@
 # Changelog
 
+## [Unreleased]
+
+## [0.1.1] - 2026-12-13
+
+### Changed
+
+- 四段文法第三段由「方案」更名为「处方」，避免与整体「解决方案」重复；体例说明、方向页与子方案同步。
+
 ## [0.1.0] - 2026-12-13
 
 ### Added
@@ -23,5 +31,3 @@
 ### Removed
 
 - 删除方向 `business-development`（商务接单）、`devops-engineering`（工程交付）、`human-resources`（人才培养与雇佣）及其子方案 `client-discovery`、`lifecycle-delivery`、`talent-development`。
-
-## [Unreleased]
