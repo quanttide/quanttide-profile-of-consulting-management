@@ -6,8 +6,8 @@
 
 - 初始化档案仓，按「方向 → 方案 → 步骤」三层组织，方案正文统一为 困境 → 原因 → 方案 → 反馈 四段。
 - 方向清单（九个）：`product-development`（需求与设计）、`software-engineering`（软件工程）、`vibe-working`（AI 办公工作流）、`vibe-coding`（AI 编程）、`game-development`（游戏研发）、`infrastructure`（基础设施）、`meta-engineering`（元工程）、`asset-management`（资产落位）、`consulting-management`（咨询管理）。
-- `software-engineering`：主方案与 `clarify.md`（问题澄清）、`summarize.md`（总结：从日志到档案）。
-- `consulting-management`：方向页把咨询工作本身写成可执行、可移交的方案；`clarify.md`（接触澄清）以日志为唯一入口，`summarize.md`（日志到方案）按四段总结、锚在会重演的困境上。
+- `software-engineering`：主方案与 `clarify.md`（问题澄清）、`summarize.md`（总结：从日志到档案）、`verify.md`（验证：从软件方案到对外口径）。
+- `consulting-management`：方向页把咨询工作本身写成可执行、可移交的方案；`clarify.md`（接触澄清）以日志为唯一入口，`summarize.md`（日志到方案）按四段总结、锚在会重演的困境上，`verify.md`（从咨询方案到对外口径）把价值总结进 `data/brochure/solutions/`。
 - `asset-management`：老仓收编与档位裁剪两条蓝图；首个方案 `init-domain-second-brain.md`。
 - `meta-engineering`：派活与验收、档案与代码同步、判据的收与删三条蓝图；首个方案 `domain-switching.md`。
 - `infrastructure`：资产清点与变更回滚两条待建方案。
