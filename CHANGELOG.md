@@ -1,21 +1,27 @@
 # Changelog
 
-## [Unreleased]
-- 方案 `platform-decision`（AI 办公平台选择）并入方向页 `vibe-working/index.md`，不再单列；平台选型结论（WorkBuddy + 腾讯文档）与工作流走法合在一页，方向 README 的方案清单随之清空
-- 根 README「档案体例」四段改为 困境 / 原因 / 方案 / 反馈，与 `software-engineering` 方案对齐；全部 16 篇旧四段内容文档（各方向 index 与方案页）逐篇重写到新四段，旧标题不再出现
-- 新增方向 `asset-management`（资产落位）：方向页列两条蓝图（老仓收编、档位裁剪）；首个方案 `init-domain-second-brain.md`——初始化领域第二大脑，读者定为下一个到客户现场交付的 FDE 咨询师，需求立现场第一天要答的三件事与只够建一遍的窗口，两部分：建仓库的定式（核存在性、定仓名与档位、抄骨架、建仓推送、推平三层指针、验证），工具库与平台与实验室三仓初始化合成一个解决方案；根 README 方向清单由九个补为十个
-- `meta-engineering/domain-switching.md` 方案节补「几条判据」五条，每条附真付过的代价：成果判据是「不靠我」、成本集中在归属而非内容（qtdata-site 认错仓上线另一产品）、单子怎么写 AI 就怎么产出（一屏一焦点→品牌压到 16px；不增加点击→十二条全摊开）、删减比生成难（删到十四行才立住 vs 当天新首页翻成信息过载）、小单元看过了再铺开；方向页 README 不动
-- 新增方向 `meta-engineering/`（元工程）：方向说明页列三条蓝图（派活与验收、档案与代码的同步、判据的收与删）；首个方案 `domain-switching.md`——领域与档位切换，给「写什么落哪个仓」的十二行档位对照表、八步切换与三层推送动作序列、四条真付过代价的已知代价，验收五条可当场核
-- 新增方向 `infrastructure`（基础设施解决方案）：需求立「基础设施有一半在仓外没人知道是哪一半」——仓里写着一半、线上跑着另一半；意图把对象清出来（在仓里/手工/未知）与把判断方法交出去（三处对齐，不依赖当事人）；方案两条待建（资产清点、变更与回滚），验收落在「换个人也能判断、回滚是一条可执行指令」
-- `devops-engineering/index.md` 补职责边界：自动化只管「什么时候开始、产出什么制品、版本停在哪」，平台对象不归它管也不为它假设；验收补一条「流水线跑绿不等于线上生效」；根 README 方向清单由七个补为八个
-- 新增方向 `game-development` 与方案 `feedback.md`（游戏社区反馈）：主线问题是反馈闭环只在创始人一个人身上跑得通，公司内部与实训基地接不上、判断也没沉淀；方案给四个角色（反馈值守／研判／整改／核销）与一份判据清单，节奏是每天取一次、反馈当天研判，实训基地第一周陪跑第二周自查；根 README 方向清单由六个补为七个
-- 全部内容文档按四段（需求 / 意图 / 方案 / 验收）整理，规则写进根 README「档案体例」：方案页 H1 取方案名、方向页取「<方向>解决方案」，未定的节留空标题。四篇旧式方案页（商务调研、工程生命周期交付、人才培养体系、AI 办公平台选择）重写为四段，方案节补执行者与场合、验收节换成可当场核的条目；新建五个方向 index.md（商务接单、工程交付、人才培养与雇佣、AI 办公工作流、vibe-coding README）与产品研发方向对齐；根 README 方向清单由四个补为六个
-- 新增方向主线页 `product-development/index.md`：主线问题定为「解释讲完就散、产品团队反复回创始人取」——讲的时候有效（群里逐条答、用对方自己的词），但判断没沉淀，需求描述也建立不起来（AI 三层无素材来源、人整理成本过高）；主线是「解释只讲一次」，落成可检索条目、提问先比已答条目，验收写三条可核项
-- 方案落位从一个方案一个目录改成一个方案一个文件：`product-development/requirement-clarify/index.md` → `product-development/clarify.md`，README 的结构节与方向方案清单同步
-- 需求梳理按四段模板重写（需求 / 意图 / 方案 / 验收）：需求与验收回 handbook `stage/clarify.md` 取事实，原五步降级为方案节；H1 由「需求梳理五步」改为「需求梳理」
-- 需求梳理从「手册摘录」改为从 CEO 办公室实施经验看方法：需求节换为当天现场的真实缺口，意图节分「让人听懂」与「让人做出来」两部分，方案五步各补一句讲法，验收加入「对方照着走一遍」
-- 需求梳理的方案与验收落到人与场合：方案节写明三个角色（实施顾问 / 受训人 / AI）与每步的场合、谁做谁不动手，验收节改为可当场核的五条（指出出处、自己改过并说明理由、向第三人讲通、顾问没代做、下次无顾问能做完）
-- 新增方向 `vibe-working` 与方案 `platform-decision`：AI 办公平台选择（2026-11-24 形成，WorkBuddy + 腾讯文档组合，服务一个企业的 AI 办公升级改造）；步骤待实施分解
-- 解决方案按 course 结构落位：四方向目录（devops-engineering / business-development / human-resources / product-development）各立 README（方案 + 蓝图清单），首批四个方案 index（生命周期交付、商务调研、人才培养、需求梳理五步），步骤带 handbook 事实源入口；README 结构节改为解决方案与关系档案两节并存
+## [0.1.0] - 2026-12-13
 
-- 初始化档案仓。
+### Added
+
+- 初始化档案仓，按「方向 → 方案 → 步骤」三层组织，方案正文统一为 困境 → 原因 → 方案 → 反馈 四段。
+- 方向清单（九个）：`product-development`（需求与设计）、`software-engineering`（软件工程）、`vibe-working`（AI 办公工作流）、`vibe-coding`（AI 编程）、`game-development`（游戏研发）、`infrastructure`（基础设施）、`meta-engineering`（元工程）、`asset-management`（资产落位）、`consulting-management`（咨询管理）。
+- `software-engineering`：主方案与 `clarify.md`（问题澄清）、`summarize.md`（总结：从日志到档案）。
+- `consulting-management`：方向页把咨询工作本身写成可执行、可移交的方案；`clarify.md`（接触澄清）以日志为唯一入口，`summarize.md`（日志到方案）按四段总结、锚在会重演的困境上。
+- `asset-management`：老仓收编与档位裁剪两条蓝图；首个方案 `init-domain-second-brain.md`。
+- `meta-engineering`：派活与验收、档案与代码同步、判据的收与删三条蓝图；首个方案 `domain-switching.md`。
+- `infrastructure`：资产清点与变更回滚两条待建方案。
+- `game-development`：方案 `feedback.md`，四角色与判据清单。
+- `vibe-working`：AI 办公平台选择并入方向页，WorkBuddy + 腾讯文档组合。
+- `product-development`：方向页与 `clarify.md`，主线「解释只讲一次」。
+
+### Changed
+
+- 全部内容文档按四段重写；方案落位从一个方案一个目录改为一方案一文件。
+- 根 README「档案体例」四段定为 困境 / 原因 / 方案 / 反馈。
+
+### Removed
+
+- 删除方向 `business-development`（商务接单）、`devops-engineering`（工程交付）、`human-resources`（人才培养与雇佣）及其子方案 `client-discovery`、`lifecycle-delivery`、`talent-development`。
+
+## [Unreleased]
