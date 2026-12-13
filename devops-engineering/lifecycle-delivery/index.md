@@ -1,6 +1,6 @@
 # 工程生命周期交付
 
-## 需求
+## 困境
 
 工程从规划到监控没有统一动作与验收，代价是发布总出事、职责说不清。事实源 [stage/](https://github.com/quanttide/quanttide-devops/blob/main/docs/handbook/stage/index.md)，每个阶段一篇手册。
 
@@ -8,17 +8,17 @@
 
 靠口头同步阶段状态也不行——构建、测试、发布三个节点的状态必须能查。
 
-## 意图
+## 原因
 
-分两部分解决。
+根因：阶段没有被定死成「逐项交付 + 明确动作与验收」，每段做法随人而异，交接处最薄。
 
-第一部分，把阶段定死：规划到监控九项逐项交付，每阶段有明确动作与验收，下游阶段拿得到上游产物。
+加剧因素：阶段状态靠口头与会议同步，构建、测试、发布三个关键节点没有可查的落点。
 
-第二部分，把状态可见：构建、测试、发布这三个关键节点的状态落在能查的地方，不靠会议同步。
+典型表现：九环里总有几环缺失；出事时没人指得出断在哪一环，只能找当时的人问。
 
 ## 方案
 
-方法本体在手册 stage 目录，这里给阶段、执行者与场合。
+把九阶段逐项定死，每阶段给动作、执行者、场合与验收，下游拿得到上游产物。方法本体在手册 stage 目录，这里给阶段、执行者与场合。
 
 1. **规划**（研发负责人，项目启动）——需求与任务管理（[plan.md](https://github.com/quanttide/quanttide-devops/blob/main/docs/handbook/stage/plan.md)）
 2. **开发**（研发工程师，开发期）——子模块化开发管理（[develop.md](https://github.com/quanttide/quanttide-devops/blob/main/docs/handbook/stage/develop.md)）
@@ -30,9 +30,10 @@
 8. **运维**（研发工程师，日常）——日常运维（[operate.md](https://github.com/quanttide/quanttide-devops/blob/main/docs/handbook/stage/operate.md)）
 9. **监控**（研发工程师，持续）——运行监控（[monitor.md](https://github.com/quanttide/quanttide-devops/blob/main/docs/handbook/stage/monitor.md)）
 
-## 验收
+## 反馈
 
-- 九个阶段各有可指认的动作与验收文本，断在哪一阶段能指出来
-- 每次发布留有审计记录，事后能查这次发了什么
-- 构建与测试状态在系统里查得到，不靠口头或会议同步
-- 阶段交接时，下游拿得到上游的产物
+- 九个阶段各有可指认的动作与验收文本，断在哪一阶段能指出来。
+- 每次发布留有审计记录，事后能查这次发了什么。
+- 构建与测试状态在系统里查得到，不靠口头或会议同步。
+- 阶段交接时，下游拿得到上游的产物。
+- 信号：发布出事时几分钟内能指到具体阶段与缺失动作，说明链条可用；仍要「找当时的人问」，说明某阶段的验收没落地。

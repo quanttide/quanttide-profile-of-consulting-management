@@ -1,6 +1,6 @@
 # 人才培养体系
 
-## 需求
+## 困境
 
 培训脱离业务，人走了方法也跟着走。事实源 [training/](https://github.com/quanttide/quanttide-human/blob/main/docs/handbook/training/index.md)，六条核心思想总结自公司核心成员培养实践。
 
@@ -8,17 +8,17 @@
 
 所以需要的是一条从执行、到思考、再到带人的角色跃迁路径，而且每一步都有能验的东西。
 
-## 意图
+## 原因
 
-分两部分解决。
+根因：培训与真实业务脱钩，只给结论不给思维，经验也没有沉淀载体。
 
-第一部分，把工作变成教材：客户建档、报价、谈判、预算、交付这些真实任务自带压力与反馈，被拒绝的客户、返工的报价单、出问题的交付就是最好的教案。
+加剧因素：管理者习惯替下属做完；让 AI 出结论、人只转述，思考被外包。
 
-第二部分，把经验留成组织资产：晋升验收到「能教别人干」为止，经验沉淀为手册、清单、制度才算属于组织。
+典型表现：只教结论人只会照抄；只在教室学、上手用不上；什么都替下属做，他接不了手；经验留个人身上，人一走就空。
 
 ## 方案
 
-方法本体在手册 training 目录，这里给内容、执行者与场合。
+把工作变成教材，走执行 → 思考 → 带人的跃迁，终点是能教别人干。方法本体在手册 training 目录，这里给内容、执行者与场合。
 
 1. **以真实业务为教材**（管理者安排，日常业务中）——工作即课堂，真实任务自带压力与反馈（[business-as-textbook.md](https://github.com/quanttide/quanttide-human/blob/main/docs/handbook/training/business-as-textbook.md)）
 2. **授之以渔：先给框架**（管理者，带教对话）——给框架给方法，用提问代替给答案，把思维过程讲出来（[framework-first.md](https://github.com/quanttide/quanttide-human/blob/main/docs/handbook/training/framework-first.md)）
@@ -27,9 +27,10 @@
 5. **终点是教别人干**（被带的人，晋升考核）——沉淀为手册清单制度才属于组织，是晋升验收标准（[teaching-others.md](https://github.com/quanttide/quanttide-human/blob/main/docs/handbook/training/teaching-others.md)）
 6. **按阶段一人一策**（管理者，全程）——新人重思考、骨干重经营、高管重机制，节奏不可颠倒（[staged-training.md](https://github.com/quanttide/quanttide-human/blob/main/docs/handbook/training/staged-training.md)）
 
-## 验收
+## 反馈
 
-- 被带的人交上来的东西是自己复述的结果，不是 AI 原文
-- 他手上有过在容错空间里自己决策的记录，不是只执行指令
-- 晋升前他能把这件事教给下一个人，并留下可复用的手册或清单
-- 同一套方法没有同时用在新人身上和高管身上
+- 被带的人交上来的东西是自己复述的结果，不是 AI 原文。
+- 他手上有过在容错空间里自己决策的记录，不是只执行指令。
+- 晋升前他能把这件事教给下一个人，并留下可复用的手册或清单。
+- 同一套方法没有同时用在新人身上和高管身上。
+- 信号：带教期间管理者替做的次数与被带人独立完成的比例。独立完成上升、替做下降，说明跃迁成立；反过来说明还停在手把手阶段。
