@@ -11,6 +11,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- 补齐 `vibe-coding` 与 `vibe-working` 方向页：补 frontmatter，处方落成可照做的步骤，反馈落成可验证的判据。
+
 ## [0.1.1] - 2026-12-13
 
 ### Changed
