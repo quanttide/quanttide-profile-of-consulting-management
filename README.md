@@ -4,14 +4,12 @@
 
 ## 解决方案
 
-一个方向一篇，落 `solutions/`：方向陈述、方案与蓝图缩编成单篇 `<方向>.md`（如 `game-development.md`），正文按四段展开；方向下另有独立方案的，落成处方与反馈下的分节（如 `### 需求梳理`）。档案收进行中的信息——蓝图与未定稿的方案；方案固化后升为案例，迁入 `docs/gallery/solutions/`（案例集），档案不留副本，位置留给新信息。
+档案收进行中的信息——蓝图与未定稿的方案；方案固化后迁出档案，不留副本：升为案例的迁入 `docs/gallery/solutions/`（案例集），方法本体迁入各域 handbook（单一事实源）。写法见 `docs/gallery/solutions/index.md`。
 
-现设五个方向：`product-development`（需求与设计）、`game-development`（游戏研发）、`infrastructure`（基础设施）、`meta-engineering`（元工程：做事情的方法本身——仓族组织、内容归位、派活与验收）、`asset-management`（资产落位：一个领域要哪些仓、每个仓装什么）。
+当前无在档方案。已迁出：学习管理、软件工程、咨询管理、AI 办公（`vibe-working`）、AI 编程（`vibe-coding`）五个案例迁入 `docs/gallery/solutions/`；游戏研发迁入 quanttide-game 手册 `docs/handbook/feedback/index.md`，资产管理迁入 quanttide-asset 手册 `docs/handbook/initialization/index.md`；产品研发、基础设施、元工程三篇删除。
 
-- **方案**——方向下可独立交付的解决方案单元，对应课程的课节位。写法见 `docs/gallery/solutions/index.md`。
+- **方案**——方向下可独立交付的解决方案单元，对应课程的课节位。
 - **步骤**——方案内问题分解的执行序列，编号即顺序，对应课程的步骤位。方法本体在各域 handbook（单一事实源），步骤带事实源入口，正文不复制。
-
-已固化的案例（迁自本档案）：学习管理、软件工程、咨询管理、AI 办公（`vibe-working`）、AI 编程（`vibe-coding`）。进行中的方案见 `solutions/` 各篇；想清楚但未展开的挂该篇蓝图清单，与课程档案的 blueprints 同一机制。
 
 ## 档案体例
 

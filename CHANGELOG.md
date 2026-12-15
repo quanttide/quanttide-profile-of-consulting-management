@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Changed
+
+- 根 README 随方案迁出更新：去掉五个方向与 `solutions/` 组织说明，改列已迁出方案的案例集与手册去向。
+
 ## [0.1.3] - 2026-12-15
 
 ### Changed
