@@ -11,6 +11,11 @@
 
 ## [Unreleased]
 
+### Removed
+
+- 五个方向目录缩编为单篇迁入 `solutions/`：`asset-management`、`game-development`、`infrastructure`、`meta-engineering`、`product-development` 各一篇 `<方向>.md`，方向陈述、方案与蓝图同住一篇，方向目录随之删除；根 README 组织说明同步。
+- 固化方案升为案例，迁入 `docs/gallery/solutions/`，档案不留副本：`learning-management`（含四个生命周期子方案）、`vibe-working`、`vibe-coding`、`software-engineering` 与 `consulting-management`（后两者主方案与 clarify / summarize / verify 三个子方案先合并为单篇）。方向目录随之删除，根 README 方向清单由九个改为五个。
+
 ### Changed
 
 - 学习管理：在班补「加分」机制（任何一项加分须有第二个人经手），出班补「班委周会」五条自运转判据；事实源分层与「总结归班助」的分工未动。
