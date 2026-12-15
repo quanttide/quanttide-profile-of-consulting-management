@@ -1,5 +1,20 @@
 # Changelog
 
+## [Unreleased]
+
+## [0.1.3] - 2026-12-15
+
+### Changed
+
+- 学习管理方案改写：困境根因分层，补事实源与组织分工、五条验收；在班补「加分」机制（任何一项加分须有第二个人经手），出班补「班委周会」五条自运转判据；事实源分层与「总结归班助」的分工未动。
+- 软件工程方案修订：失效归档保留记录，反馈补两个率与适用边界，修复 frontmatter。
+- 补齐 `vibe-coding` 与 `vibe-working` 方案：补 frontmatter，处方落成可照做的步骤，反馈落成可验证的判据。
+
+### Removed
+
+- 固化方案升为案例，迁入 `docs/gallery/solutions/`，档案不留副本：`learning-management`（含四个生命周期子方案）、`vibe-working`、`vibe-coding`、`software-engineering` 与 `consulting-management`（后两者主方案与 clarify / summarize / verify 三个子方案先合并为单篇）。方向目录随之删除，根 README 方向清单由九个改为五个。
+- 五个方向方案迁出档案，不留副本：`game-development` 迁入 quanttide-game 手册 `docs/handbook/feedback/index.md`，`asset-management` 迁入 quanttide-asset 手册 `docs/handbook/initialization/index.md`；`product-development`、`infrastructure`、`meta-engineering` 三篇删除。方向目录与 `solutions/` 删除。
+
 ## [0.1.2] - 2026-12-14
 
 ### Added
@@ -8,18 +23,6 @@
 ### Changed
 - 将学习管理方案按生命周期拆分为四个阶段的子方案，分别对应招生、入学、参与和退出四个阶段
 - 精简学习管理方案描述与处方开头的表述
-
-## [Unreleased]
-
-### Removed
-
-- 五个方向目录缩编为单篇迁入 `solutions/`：`asset-management`、`game-development`、`infrastructure`、`meta-engineering`、`product-development` 各一篇 `<方向>.md`，方向陈述、方案与蓝图同住一篇，方向目录随之删除；根 README 组织说明同步。
-- 固化方案升为案例，迁入 `docs/gallery/solutions/`，档案不留副本：`learning-management`（含四个生命周期子方案）、`vibe-working`、`vibe-coding`、`software-engineering` 与 `consulting-management`（后两者主方案与 clarify / summarize / verify 三个子方案先合并为单篇）。方向目录随之删除，根 README 方向清单由九个改为五个。
-
-### Changed
-
-- 学习管理：在班补「加分」机制（任何一项加分须有第二个人经手），出班补「班委周会」五条自运转判据；事实源分层与「总结归班助」的分工未动。
-- 补齐 `vibe-coding` 与 `vibe-working` 方向页：补 frontmatter，处方落成可照做的步骤，反馈落成可验证的判据。
 
 ## [0.1.1] - 2026-12-13
 
